@@ -29,7 +29,7 @@
 ## 项目结构
 
 ```
-mvc_202203049135/
+mvc-user-management/
 ├── pom.xml                              # Maven 项目配置
 ├── src/
 │   ├── main/
@@ -98,8 +98,8 @@ private final String DBPASSWORD = "your_password";
 2. **初始化数据库**：执行上方 SQL 建表语句
 3. **配置数据库连接**：修改 `DataBaseConnection.java` 中的数据库密码
 4. **构建项目**：在项目根目录执行 `mvn clean package`
-5. **部署运行**：将生成的 `target/mvc_202203049135-1.0-SNAPSHOT.war` 部署到 Tomcat 的 `webapps` 目录，启动 Tomcat
-6. **访问应用**：浏览器打开 `http://localhost:8080/mvc_202203049135-1.0-SNAPSHOT/`
+5. **部署运行**：将生成的 `target/mvc-user-management-1.0-SNAPSHOT.war` 部署到 Tomcat 的 `webapps` 目录，启动 Tomcat
+6. **访问应用**：浏览器打开 `http://localhost:8080/mvc-user-management-1.0-SNAPSHOT/`
 
 ## 主要页面路由
 
