@@ -5,9 +5,9 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>com.example</groupId>
-    <artifactId>mvc_202203049135</artifactId>
+    <artifactId>mvc-user-management</artifactId>
     <version>1.0-SNAPSHOT</version>
-    <name>mvc_202203049135</name>
+    <name>mvc-user-management</name>
     <packaging>war</packaging>
 
     <properties>
